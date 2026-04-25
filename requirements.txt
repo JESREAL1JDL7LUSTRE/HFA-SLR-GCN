@@ -1,0 +1,28 @@
+# Core deep learning
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# Pose estimation / landmark extraction
+mediapipe==0.10.9
+opencv-python==4.9.0.80
+
+# Numerical / data
+numpy==1.24.4
+scipy==1.11.4
+scikit-learn==1.4.0
+
+# Configuration
+PyYAML==6.0.1
+
+# Logging & visualization
+tensorboard==2.15.1
+matplotlib==3.8.2
+seaborn==0.13.2
+tqdm==4.66.1
+
+# Efficiency profiling
+thop==0.1.1.post2209072238
+
+# Optional but recommended
+einops==0.7.0
